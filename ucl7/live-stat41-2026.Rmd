@@ -182,7 +182,7 @@ Start looking at Chapter 7 of the notes
 
 - Matrix multiplication
 - P vs NP
-
+- Quick and bucketsort
 
 
 <br>
