@@ -1,0 +1,58 @@
+---
+title: "Material coverage and the summer examination"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Introduction
+
+This is an important document that will clarify what is examinable.   There are some differences between what was covered in class and what appears in the class notes, that were made available, in whole, at the beginning of the term.    The general principle is that anything that was covered in class is examinable.
+
+# An overview of some of the differences
+
+## Some things we covered that are not in the notes, but are examinable 
+
+This is not an exhaustive list.  A more comprehensive summary of what we covered in class is available [here](https://tsoo-math.github.io/ucl7/live-stat41-2026.html)
+
+- We covered Karatsuba algorithm, which is not in the notes.
+
+- We covered the Master theorem in class, and thus this is not optional; this is contrary to what is suggested by a footnote in page 18 of the notes.
+
+- We covered the Bellman-Ford algorithm and Dijkstra's algorithm in a bit more detail than the notes; in particular, we used in greater depth the concept of relaxation. 
+
+- We covered heaps and priority queues and their relation to Dijkstra's algorithm.  The footnote in the notes, on page 61, suggest that this is optional material, but it is not for us.
+
+- We spent a bit more time on the filtering problem, and this is examinable; the notes suggests that this topic is optional, but it is not for us.
+
+- We covered the Huffman alogrithm and some associated background about Shannon codes, which is not in the notes.
+
+
+## Some things in the notes that we did not cover and are not examinable 
+
+- Open addresssing, Section 3.7.3
+- Market basket analysis, Section 4.4
+- Model selection, Section 6.5
+
+##  Some things in the notes that we may not have the time to cover
+
+If we are not able to cover these items in class, then they will not be examinable.
+
+- Quicksort, page 19 
+- Bucketsort, Section 2.5
+- Order statistics, Section 2.6
+- Combinatorial optimisation by equilibrium, Section 6.4
+
+
+
+
+<br>
+<br>
+
+ Version:  `r format(Sys.time(), '%d %B %Y')`
+
+<br>
+<br>
+<br>
