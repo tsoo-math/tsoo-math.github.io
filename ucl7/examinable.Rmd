@@ -21,6 +21,8 @@ This is not an exhaustive list.  A more comprehensive summary of what we covered
 
 - We covered the Master theorem in class, and thus this is not optional; this is contrary to what is suggested by a footnote in page 18 of the notes.
 
+-  We spent a bit more time on hashes and their basic probabilistic analysis
+
 - We covered the Bellman-Ford algorithm and Dijkstra's algorithm in a bit more detail than the notes; in particular, we used in greater depth the concept of relaxation. 
 
 - We covered heaps and priority queues and their relation to Dijkstra's algorithm.  The footnote in the notes, on page 61, suggest that this is optional material, but it is not for us.
