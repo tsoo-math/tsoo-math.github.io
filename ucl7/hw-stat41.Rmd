@@ -108,6 +108,12 @@ $M(1; j) = \pi_j e_{jy_1}.$
 
 # Week 14
 
+- Read about the optimality (for the proposers) of the Gale-Shapley algorithm; at the beginning of the paper, there is a proof of correctness that gives some extras, and it is not much harder, see [this](optimality) 
+
+-  What is the complexity of computing the inverse of a matrix, using your standard Gauss–Jordan elimination from elementary linear algebra?
+
+- Review elementary matrix [operations](https://en.wikipedia.org/wiki/Elementary_matrix) and their associated matrices.
+
 # Week 15
 
 # Week 16

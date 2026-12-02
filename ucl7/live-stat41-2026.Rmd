@@ -168,7 +168,12 @@ Start looking at Chapter 7 of the notes
 
 - Gale-Shapely stable matching continued
 
+- We began a discussion of the importance of matrices
 
+
+##  Week 14
+
+- Strassen's theorem on faster matrix multiplication
 
 # Week 15
 
@@ -181,6 +186,7 @@ Start looking at Chapter 7 of the notes
 # The priority queue
 
 - Matrix multiplication
+- LUP decomposition
 - P vs NP
 - Quick and bucketsort
 
