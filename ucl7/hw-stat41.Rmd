@@ -114,6 +114,15 @@ $M(1; j) = \pi_j e_{jy_1}.$
 
 - Review elementary matrix [operations](https://en.wikipedia.org/wiki/Elementary_matrix) and their associated matrices.
 
+- Check for yourself, using a numerical example, that what we said about the LU-decomposition is legit.
+
+- Does it makes sense to consider a UL-decomposition? 
+
+- Suppose that the we can do the LU-decomposition, so that $A=LU$.  Show that you can further demand that $A= LDV$, where $D$ is a diagonal matrix and $V$ is a unit upper triangular matrix.
+
+- Suppose that we can do the LU-decomposition for a non-singular matrix $A$.   Must this decomposition be unique?
+
+
 # Week 15
 
 # Week 16
@@ -132,7 +141,7 @@ Please also see the remarks [here](https://tsoo-math.github.io/ucl7/examinable.h
   - Prim's algorithm?
   - $0-1$-knapsack problem?
   - The Filtering problem?
-  - the Hoffman coding?
+  - The Hoffman coding?
 
 
 - Consider a finite set of integers $S$ of size $n$  Let $z$ be a given integer. 

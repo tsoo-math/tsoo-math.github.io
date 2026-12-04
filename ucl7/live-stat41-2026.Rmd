@@ -171,11 +171,23 @@ Start looking at Chapter 7 of the notes
 - We began a discussion of the importance of matrices
 
 
-##  Week 14
+##  Week 14b
 
 - Strassen's theorem on faster matrix multiplication
+  - [Nothing](https://youtu.be/XGef78mJ4kM?si=FBTUx-bxnPu5pLVg&t=31) happens, as Q says in Star Trek TNG, if its 8 multiplications.
+  - Magic if its 7.
+
+- LU-decomposition
+
+- We started a discussion about the condition number.
 
 # Week 15
+
+Start reading the final chapter of the notes!
+
+## Week 15a
+
+- Stability, numerical and backward
 
 # Week 16
 
@@ -185,8 +197,7 @@ Start looking at Chapter 7 of the notes
 
 # The priority queue
 
-- Matrix multiplication
-- LUP decomposition
+
 - P vs NP
 - Quick and bucketsort
 
