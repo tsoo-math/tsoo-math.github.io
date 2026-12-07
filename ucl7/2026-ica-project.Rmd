@@ -130,7 +130,10 @@ You are to make two 5 minute presentations/videos on the following topics:
   * Greedy algorithms
   * Bellman Ford algorithm
   * Dijkstra's algorithm
-  * *More topics to be added*
+  * Huffman coding
+  * Stable Matching
+  * Numerical stability 
+  * P vs NP
   
 Pick two topics from the above list; for each of your selections, record a 5 minute presentation.  
 
@@ -156,17 +159,23 @@ Here, the target audience is someone who *just finished* Stat0041.   You are to 
   * Max-Flow and Min-Cut theorem and Strassen's monotone coupling theorem
   * Sampling a uniform spanning tree
   * Analog computers
-  *  *Possibly more topics to be added*
+  * The Intel chip bug of 1994
+  * Matrix multiplication, from Strassen to 2026.
+  * VP vs VNP
 
 
-The written report along with all the recorded presentations will be submitted on Moodle.  
+# Other important notes
+
+* You will register your group on Moodle.
+
+* The written report along with all the recorded presentations will be submitted on Moodle. 
+
+* Do not go over the allowed limits for the oral presentations and written report.
+
+* To avoid technical problems, limit your total file upload to 1GB.
   
   
   
-
-<br>
-<br>
-
 
 
 # Grading scheme
