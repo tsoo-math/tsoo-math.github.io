@@ -199,6 +199,7 @@ Start reading the final chapter of the notes!
 
 
 - P vs NP
+- The two points with the min distance
 - Quick and bucketsort
 
 
