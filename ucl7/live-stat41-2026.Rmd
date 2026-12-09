@@ -187,7 +187,14 @@ Start reading the final chapter of the notes!
 
 ## Week 15a
 
-- Stability, numerical and backward
+- We officially released the ICA
+- Machine $\epsilon$
+- Backward stability
+
+## Week 15b
+
+- Main theorem combining the condition number and stability
+
 
 # Week 16
 
