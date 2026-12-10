@@ -194,18 +194,22 @@ Start reading the final chapter of the notes!
 ## Week 15b
 
 - Main theorem combining the condition number and stability
-
+- We introduced P vs NP and discussed in some detail:
+  - SAT problem
+  - Clique problem
 
 # Week 16
 
+## Week 16a
 
+- The vertex cover problem
+
+##  Week 16b
 
 
 
 # The priority queue
 
-
-- P vs NP
 - The two points with the min distance
 - Quick and bucketsort
 
