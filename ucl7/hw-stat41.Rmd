@@ -125,6 +125,16 @@ $M(1; j) = \pi_j e_{jy_1}.$
 
 # Week 15
 
+- Show that addition by $1$ is not backward stable.
+- Show that addition is backward stable.
+  - What is the condition number?
+  - What is addition accurate?
+- Check that the dot-product in $\mathbb{R}^2$ is backward stable.
+- Does it matter if I use $\| \tilde{x}\|$ in the denominator, in the definition of backward stability, instead of  $\| x\|$?
+
+- It is possible to show that any proposition formula $\phi$ has an equisatisfiable formula $\psi$ that is a 2-CNF; thus $\psi$ is satisfiable if and only if $\phi$ is satisfiable, but $\psi$ has the extra restriction that it is a 2-CNF.  It is also possible to show that the satifisablility problem for 2-CNFs is P.  Is this contradiction?  Explain.  
+
+
 # Week 16
 
 
