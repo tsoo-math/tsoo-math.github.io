@@ -210,7 +210,9 @@ Start reading the final chapter of the notes!
 
 # The priority queue
 
+- 2-SAT
 - The two points with the min distance
+- A lower bound on comparison sort
 - Quick and bucketsort
 
 
