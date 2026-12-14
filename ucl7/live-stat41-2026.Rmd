@@ -38,6 +38,7 @@ We may  *attempt* to live stream, the live in-person sessions.  Please note that
 - We introduced faster than $O(n^2)$ multiplication, where $n=2^k$ is the number of digits,  due to [Karatsuba ](https://en.wikipedia.org/wiki/Karatsuba_algorithm); we got $O(n^{\log_2 3})$; this is $3^k$, which  corresponds to the number of single digit multiplications at the end of the divide and conquer.
   -  Although the final answer is correct, in my haste, I think I did not properly estimate the number of additions/subtractions required.     I should of said that each level $j$, we basically have $3^j$ additions with numbers that  which are of length $2^{k-j}$, this gives the summation,
   $$\sum_{j=1}^k 2^{k-j}3^j \leq 3\cdot3^{k}.$$
+  - Straight from the source [himself](http://www.ccas.ru/personal/karatsuba/divcen.pdfhttp://www.ccas.ru/personal/karatsuba/divcen.pdf), well, it has been translated.
 - We formally introduced the big $O$ notation and gave a sufficient condition in terms of limits
 - We analysed more carefully the selection sort algorithm.
   - We introduced the concept of a loop-invariant
@@ -78,7 +79,7 @@ We may  *attempt* to live stream, the live in-person sessions.  Please note that
   * Then $T(n) = T(b^k) = \Theta(a^k) + \sum_{\ell=0} ^{k-1} + \Theta(a^k) + a^{k-1-\ell}f(b^\ell) \leq a^{-1}f(b^k)\sum_{\ell=0} ^{k-1} c^{k-\ell} \leq \Theta(a^k) + \frac{a^{-1}f(b^k)}{1-c}.$
   * The result that $T(n) = T(b^k) =O(f(n))$ now follows, since by assumption $f(n) = \Omega(n^{\log_b a + \epsilon})$; it is not much harder to get that it is actually $\Theta(f(n))$.
   * More details in Section 4.6 of the CLRS-Algorithms book.
-- We discussed simple uniform hashing.
+- We discussed simple uniform hashing.  (CLRS Chapters 11.1 and 11.2)
 - We introduced the adjacency  matrix for counting walks on graphs.
 
 #  Week 9
@@ -144,7 +145,7 @@ Start looking at Chapter 6 of the notes
 
 ##  Week 13a
 
--  We continued our discussion of the $0-1$-knapsack problem
+-  We continued our discussion of the $0$-$1$-knapsack problem
 - We introduced the travelling salesman problem
 - We discussed the greedy vacuum cleaner problem for Poisson point processes
   - More info [here](https://link.springer.com/article/10.1007/s11134-011-9246-x)
@@ -203,9 +204,9 @@ Start reading the final chapter of the notes!
 ## Week 16a
 
 - The vertex cover problem
+- Hamiltonian cycle problem and the TSP
 
 ##  Week 16b
-
 
 
 # The priority queue
