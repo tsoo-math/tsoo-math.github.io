@@ -38,7 +38,7 @@ We may  *attempt* to live stream, the live in-person sessions.  Please note that
 - We introduced faster than $O(n^2)$ multiplication, where $n=2^k$ is the number of digits,  due to [Karatsuba ](https://en.wikipedia.org/wiki/Karatsuba_algorithm); we got $O(n^{\log_2 3})$; this is $3^k$, which  corresponds to the number of single digit multiplications at the end of the divide and conquer.
   -  Although the final answer is correct, in my haste, I think I did not properly estimate the number of additions/subtractions required.     I should of said that each level $j$, we basically have $3^j$ additions with numbers that  which are of length $2^{k-j}$, this gives the summation,
   $$\sum_{j=1}^k 2^{k-j}3^j \leq 3\cdot3^{k}.$$
-  - Straight from the source [himself](http://www.ccas.ru/personal/karatsuba/divcen.pdfhttp://www.ccas.ru/personal/karatsuba/divcen.pdf), well, it has been translated.
+  - Straight from the source [himself](http://www.ccas.ru/personal/karatsuba/divcen.pdf), well, it has been translated.
 - We formally introduced the big $O$ notation and gave a sufficient condition in terms of limits
 - We analysed more carefully the selection sort algorithm.
   - We introduced the concept of a loop-invariant
