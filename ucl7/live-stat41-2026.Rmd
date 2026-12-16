@@ -205,6 +205,10 @@ Start reading the final chapter of the notes!
 
 - The vertex cover problem
 - Hamiltonian cycle problem and the TSP
+  - In particular, we observed that the TSP asks for a Hamiltonian cycle of the least cost. 
+- We have by Cook and Levin, which we will not prove, that the SAT problem is NP-complete, so we also have 
+$$SAT \leq_P 3SAT \leq_P Clique \leq_P VC \leq HC \leq_P TSP,$$
+so that these are all NP-complete.  We were able easily demonstrate  $3SAT \leq_P Clique \leq_P VC$ and  $HC_P \leq_P TSP$; see Section 34.5 in the  Algorithms book.
 
 ##  Week 16b
 
