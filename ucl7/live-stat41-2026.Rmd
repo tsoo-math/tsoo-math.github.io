@@ -216,6 +216,7 @@ so that these are all NP-complete.  We were able easily demonstrate  $3SAT \leq_
 # The priority queue
 
 - 2-SAT
+- SAT reduction to 3SAT
 - The two points with the min distance
 - A lower bound on comparison sort
 - Quick and bucketsort
