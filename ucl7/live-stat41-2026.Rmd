@@ -207,18 +207,23 @@ Start reading the final chapter of the notes!
 - Hamiltonian cycle problem and the TSP
   - In particular, we observed that the TSP asks for a Hamiltonian cycle of the least cost. 
 - We have by Cook and Levin, which we will not prove, that the SAT problem is NP-complete, so we also have 
-$$SAT \leq_P 3SAT \leq_P Clique \leq_P VC \leq HC \leq_P TSP,$$
+$$SAT \leq_P 3SAT \leq_P Clique \leq_P VC \leq_P HC \leq_P TSP,$$
 so that these are all NP-complete.  We were able easily demonstrate  $3SAT \leq_P Clique \leq_P VC$ and  $HC_P \leq_P TSP$; see Section 34.5 in the  Algorithms book.
+
+- For more information, see Karp's 21 [problems](https://cgi.di.uoa.gr/~sgk/teaching/grad/handouts/karp.pdf).
 
 ##  Week 16b
 
+- We directly showed that $Clique \leq_P SAT$.
+- 2-SAT (Exercise 34.4.7, in the Algorithms book)
+- A lower bound on comparison sort (Section 8.1, in the Algorithms book)
+- The two points with the min distance (Section 33.4, in the Algorithms book)
 
-# The priority queue
 
-- 2-SAT
-- SAT reduction to 3SAT
-- The two points with the min distance
-- A lower bound on comparison sort
+
+
+
+
 
 
 <br>
