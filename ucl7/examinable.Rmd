@@ -40,10 +40,6 @@ This is not an exhaustive list.  A  summary of what we covered in class is avail
 - Market basket analysis, Section 4.4
 - Model selection, Section 6.5
 
-##  Some things in the notes that we may not have the time to cover
-
-If we are not able to cover these items in class, then they will not be examinable.
-
 - Quicksort, page 19 
 - Bucketsort, Section 2.5
 - Order statistics, Section 2.6
